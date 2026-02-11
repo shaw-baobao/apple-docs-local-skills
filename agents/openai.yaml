@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Docs Local"
+  short_description: "Search Apple docs without MCP"
+  default_prompt: "Use $apple-docs-local to search and read Apple docs with local Cupertino CLI first, then fallback to official web sources when local mode is unavailable."
